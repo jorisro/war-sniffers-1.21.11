@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "warsniffers",
+	"version": "${version}",
+	"name": "War Sniffers",
+	"description": "Adds catapults that can be put onto a sniffer's back to shoot boulders at things!",
+	"authors": [
+		"MankMonk"
+	],
+	"contact": {
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/warsniffers/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.mankmonk.warsniffers.WarSniffers"
+		],
+		"fabric-datagen": [
+			"net.mankmonk.warsniffers.WarSniffersDataGenerator"
+		],
+		"client": [
+			"net.mankmonk.warsniffers.WarSniffersClient"
+		]
+	},
+	"mixins": [
+		"warsniffers.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
